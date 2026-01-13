@@ -1,0 +1,72 @@
+{
+    "python.languageServer": "Pylance",
+    "python.analysis.autoImportCompletions": true,
+    "javascript.suggest.autoImports": true,
+    "python.analysis.typeCheckingMode": "basic",
+    "editor.quickSuggestions": {
+    "other": true, 
+    "comments": false,
+     "strings": true,
+     "imports": true
+    },
+    "python.analysis.enableTroubleshootMissingImports": true,
+    "code-runner.languageIdToFileExtensionMap": {
+
+        "bat": ".bat",
+        "powershell": ".ps1",
+        "typescript": ".ts"
+    },
+    "python.analysis.packageIndexDepths": [
+
+        {
+            "name": "sklearn",
+            "depth": 2
+        },
+        {
+            "name": "matplotlib",
+            "depth": 2
+        },
+        {
+            "name": "scipy",
+            "depth": 2
+        },
+        {
+            "name": "django",
+            "depth": 2
+        },
+        {
+            "name": "flask",
+            "depth": 2
+        },
+        {
+            "name": "fastapi",
+            "depth": 2
+        },
+        {
+            "name": "cuda",
+            "depth": 3,
+            "includeAllSymbols": true
+        },
+        {
+            "name": "torch",
+            "depth": 5,
+            "includeAllSymbols": true
+        },
+        {
+            "name": "torchvision",
+            "depth": 3
+        },
+        {
+            "name": "torchaudio",
+            "depth": 2
+        },
+        {
+            "name": "tensorflow",  // 如果需要TensorFlow也加上
+            "depth": 3
+        },
+        {
+            "name": "transformers",  // Hugging Face Transformers
+            "depth": 3
+        }
+    ]
+}
